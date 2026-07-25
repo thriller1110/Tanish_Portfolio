@@ -2,33 +2,34 @@ import React from 'react';
 
 const About = () => {
   const pills = [
-    "Backend Specialist",
+    "Backend Engineering",
     "REST API Design",
-    "TDD",
-    "Agile",
-    "Full Stack"
+    "TDD (JUnit & Mockito)",
+    "Database Optimization",
+    "Docker & CI/CD",
+    "Clean Architecture"
   ];
 
   const stats = [
     {
-      number: "2+",
+      number: "2",
       label: "Internships",
-      desc: "Kinetix & Softpro India"
+      desc: "Kinetix & SoftPro India"
     },
     {
-      number: "3+",
+      number: "3",
       label: "Core Projects",
-      desc: "Full Stack & Microservices"
+      desc: "Task, Insurance & Calmora"
     },
     {
-      number: "90%",
-      label: "Bug Reduction",
-      desc: "Trained in strict TDD frameworks"
+      number: "85%",
+      label: "Test Coverage",
+      desc: "JUnit & PowerMockito suites"
     },
     {
-      number: "2026",
-      label: "B.Tech Graduation",
-      desc: "CSE specialization"
+      number: "30%",
+      label: "Defect Reduction",
+      desc: "Achieved via TDD workflow"
     }
   ];
 
@@ -44,13 +45,13 @@ const About = () => {
             
             <div className="about-text">
               <p>
-                I am a dedicated <strong>Java Full Stack Developer</strong> based in Pune, India, with a strong passion for designing and building highly scalable, reliable, and secure backend systems. With a solid foundation in <strong>Spring Boot</strong> and enterprise architectures, I focus on constructing clean APIs that stand up to heavy production workloads.
+                I am a dedicated <strong>Java Backend Developer</strong> based in Pune, India, with a strong passion for designing and developing scalable, reliable, and secure backend applications. With a solid foundation in <strong>Java 17, Spring Boot 3.x</strong>, and Hibernate/JPA, I focus on building robust APIs and optimizing database query performance.
               </p>
               <p>
-                Through my professional internship experiences, I have learned the invaluable impact of the <strong>Test-Driven Development (TDD)</strong> methodology. Applying continuous automated testing and Mockito testing suites, I strive for near-zero regression, achieving up to 90% bug reduction in codebase maintenance.
+                Through my software development internships, I have experienced the significant impact of the <strong>Test-Driven Development (TDD)</strong> methodology. Implementing extensive unit and integration tests using JUnit and PowerMockito, I have helped reduce post-deployment defects by approximately 30% while achieving ~85% test coverage.
               </p>
               <p>
-                I hold a strong collaborative mindset and enjoy building modern, interactive frontends using Angular and React, integrating them seamlessly with backend databases. I thrive in Agile team environments, leveraging tools like Jira, Git, and Docker to coordinate clean cycles of integration and deployment.
+                I possess a strong collaborative mindset, working across cross-functional teams in Agile sprints. I am comfortable with cloud fundamentals (AWS) and modern DevOps practices including Docker containerization, Flyway database schema versioning, and CI/CD pipelines, ensuring reliable software delivery.
               </p>
             </div>
 

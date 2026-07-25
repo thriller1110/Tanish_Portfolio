@@ -2,31 +2,31 @@ export const projects = [
   {
     id: "calmora",
     title: "Calmora — AI Mental Wellness Platform",
-    desc: "A premium AI-driven mental wellness companion combining a robust Spring Boot microservices backend with a responsive Angular frontend. Features real-time diagnostics, mood trackers, and intelligent, empathetic advice powered by Google's Gemini AI.",
+    desc: "An AI-powered mental wellness platform. Developed 10+ REST APIs for AI chatbot interactions, mood tracking, and user profile management. Integrated Google Gemini AI prompt logic to deliver personalized mental wellness recommendations. Built with Angular, Spring Boot, and PostgreSQL in a cross-functional Agile team.",
     emoji: "🌿",
     tags: ["Angular", "Spring Boot", "PostgreSQL", "Gemini AI"],
     cats: ["angular", "spring boot", "postgresql"],
     github: "https://github.com/thriller1110",
-    demo: "#" // Triggers visual demo placeholder alert
+    demo: "#"
   },
   {
     id: "task-manager",
     title: "Task Management REST API",
-    desc: "An enterprise-grade REST API backend built to coordinate team tasks and sprints. Engineered with Spring Boot, Spring Security JWT authentication, Hibernate JPA, and PostgreSQL. Demonstrates robust TDD practices with over 90% unit test coverage.",
+    desc: "A production-style RESTful Task Management System engineered with Java 17 and Spring Boot 3.2 following layered Controller–Service–Repository architecture. Implemented CRUD operations with pagination, sorting, and filtering using Spring Data JPA. Applied Jakarta Bean Validation, Flyway schema versioning, PostgreSQL indexing, and Docker containerization.",
     emoji: "📋",
-    tags: ["Java", "Spring Boot", "PostgreSQL", "JUnit", "TDD"],
+    tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Maven", "Flyway"],
     cats: ["spring boot", "postgresql"],
-    github: "https://github.com/thriller1110",
-    demo: null // No live demo
+    github: "https://github.com/thriller1110/task-management-api",
+    demo: null
   },
   {
-    id: "dictionary-app",
-    title: "Dictionary Application",
-    desc: "A high-performance dictionary query application constructed using Spring Boot MVC and MySQL. Incorporates optimized index mapping, caching, and custom JDBC connection pooling to deliver instantaneous translation and definition lookups.",
-    emoji: "📖",
-    tags: ["Java", "Spring Boot", "MySQL", "JDBC"],
+    id: "insurance-system",
+    title: "Insurance Management System",
+    desc: "A full-stack Insurance Management System following SOLID principles. Designed custom role-based authentication using a Spring HandlerInterceptor to enforce an Admin/Agent access matrix. Modeled Customer, Policy, and Lead management with Spring Data JPA and MySQL, and implemented centralized exception handling with Swagger documentation.",
+    emoji: "🛡️",
+    tags: ["Java", "Spring Boot", "Spring Data JPA", "MySQL", "JavaScript", "Swagger"],
     cats: ["spring boot", "mysql"],
-    github: "https://github.com/thriller1110",
-    demo: null // No live demo
+    github: "https://github.com/thriller1110/insurance-management-system",
+    demo: null
   }
 ];

@@ -981,6 +981,89 @@ ul {
   color: var(--navy);
 }
 
+/* Certifications Section */
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.cert-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  transition: var(--transition-normal);
+}
+
+.cert-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--blue);
+  box-shadow: var(--shadow-md);
+}
+
+.cert-icon-wrapper {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--blue);
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cert-info {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.cert-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 4px;
+}
+
+.cert-issuer {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.cert-status-badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.cert-status-badge.completed {
+  background-color: var(--success-bg);
+  color: var(--success);
+}
+
+.cert-status-badge.in-progress {
+  background-color: rgba(59, 130, 246, 0.1);
+  color: var(--blue);
+}
+
+@media (max-width: 768px) {
+  .certs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Call to Action Banner */
 .cta-banner {
   background: linear-gradient(135deg, var(--blue), var(--navy));

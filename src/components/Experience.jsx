@@ -8,22 +8,22 @@ const Experience = () => {
       company: "Kinetix Trading Solutions",
       duration: "Oct 2025 – Apr 2026",
       bullets: [
-        "Designed and implemented high-performance, scalable backend systems and robust enterprise REST APIs using Java and Spring Boot.",
-        "Pioneered strict Test-Driven Development (TDD) methodologies, achieving a 30% reduction in production code regressions and bug rates.",
-        "Formulated extensive unit and integration testing suites utilizing JUnit and PowerMockito to cover complex business logic.",
-        "Optimized Hibernate and JPA entity mapping queries, reducing database latency and boosting overall API response rates.",
-        "Actively participated in daily Agile standups, sprint reviews, and task estimation cycles using Jira and Bitbucket."
+        "Designed, developed, and deployed 10+ scalable RESTful backend services using Java and Spring Boot for production-level workflows.",
+        "Achieved ~85% unit test coverage by implementing TDD with JUnit and PowerMockito, reducing post-deployment defects by approximately 30%.",
+        "Optimized Hibernate ORM mappings and database query strategies, improving average API response time by ~25% across key endpoints.",
+        "Delivered features across 6+ Agile sprints collaborating with cross-functional teams and tracking progress via Jira.",
+        "Designed and consumed 15+ JSON-based APIs with robust exception handling, clean code practices, and proper documentation."
       ]
     },
     {
-      role: "Spring Boot Intern",
-      company: "Softpro India",
+      role: "Java / Spring Boot Intern",
+      company: "SoftPro India",
       duration: "Sep 2024 – Nov 2024",
       bullets: [
-        "Constructed custom Spring Boot MVC applications featuring multi-tier architectures (Controller, Service, Repository layers).",
-        "Engineered secure, RESTful endpoints and integrated custom database queries utilizing JDBC connection pools.",
-        "Implemented standardized RESTful status mapping and produced clean API documentation for smooth team handoffs.",
-        "Assisted in refining user schemas and database schema indexing strategies using MySQL to accelerate lookups."
+        "Built 5+ backend modules using Spring Boot MVC architecture, covering end-to-end feature development within a 3-month engagement.",
+        "Developed and documented 8+ RESTful APIs integrated with MySQL databases via JDBC, improving API reusability across modules.",
+        "Reduced cross-team integration issues by ~20% through enhanced API documentation and frontend integration support.",
+        "Managed Maven-based project dependencies and followed modular coding practices across a multi-component codebase."
       ]
     }
   ];

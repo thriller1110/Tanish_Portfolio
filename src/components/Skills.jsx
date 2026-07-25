@@ -6,11 +6,11 @@ const Skills = () => {
 
   const tabs = [
     { id: 'all', label: 'All' },
+    { id: 'languages_frontend', label: 'Languages & Frontend' },
     { id: 'backend', label: 'Backend' },
-    { id: 'frontend', label: 'Frontend' },
-    { id: 'database', label: 'Database' },
-    { id: 'tools', label: 'Tools' },
-    { id: 'testing', label: 'Testing' }
+    { id: 'database_cloud', label: 'Database & Cloud' },
+    { id: 'build_testing', label: 'Build & Testing' },
+    { id: 'core_concepts', label: 'Core Concepts' }
   ];
 
   const filteredSkills = activeTab === 'all' 

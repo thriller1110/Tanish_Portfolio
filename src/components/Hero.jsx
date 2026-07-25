@@ -31,7 +31,7 @@ const Hero = () => {
           </h1>
 
           <p className="hero-subtext">
-            Java Full Stack Developer specializing in constructing high-performance, robust enterprise applications with Spring Boot, optimizing database architectures, and engineering clean web experiences.
+            Java Backend Developer specializing in constructing high-performance, robust enterprise applications with Spring Boot, optimizing database architectures, and engineering clean, scalable APIs.
           </p>
 
           <div className="hero-actions">

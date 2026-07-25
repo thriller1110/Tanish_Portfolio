@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, MapPin, Send, AlertCircle, CheckCircle } from 'lucide-react';
+import { Mail, MapPin, Send, AlertCircle, CheckCircle, Phone } from 'lucide-react';
 import { Github, Linkedin } from './BrandIcons';
 
 const Contact = () => {
@@ -17,6 +17,12 @@ const Contact = () => {
       value: "ag.tanish.2003@gmail.com",
       link: "mailto:ag.tanish.2003@gmail.com",
       icon: <Mail size={22} />
+    },
+    {
+      label: "Phone",
+      value: "+91-9453206004",
+      link: "tel:+919453206004",
+      icon: <Phone size={22} />
     },
     {
       label: "LinkedIn",
